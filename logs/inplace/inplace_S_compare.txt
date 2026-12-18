@@ -1,0 +1,12 @@
+n = 120, members = 32, dx = 1000.000 m, dt = 144.000000 s, steps/hour = 25, steps = 1200  [INPLACE: wrong on purpose]
+prob_sum = 212032
+T_total = 8.7793 s  stencil 7.6070 s (86.6%)  host 0.8768 s (10.0%)  stats+output 0.2944 s (3.4%)
+cell updates = 5.5296e+08, rate = 7.2691e+07 updates/s, timer resolution = 1 ns
+CSV,serial,120,32,1200,8.779260,7.606989,0.876768,0.294353,7.2691e+07
+rows: reference 1536, yours 1536; rtol 1e-09
+worst relative error 2.65e+00 at member 19, hour 32, mean[d8]: yours 171.51534942, reference 47.00052150171
+prob_sum: yours 212032, reference 212270
+FAIL: 29020 values outside the tolerance
+FAIL: 2861 exceedance counts differ; first: member 0, hour 1, C > 150: yours 46, reference 30 (borderline cells 0)
+FAIL: prob_sum: yours 212032, reference 212270 (allowed difference 0); check that the 48-hour peak is taken over the 48 end-of-hour fields
+RESULT: FAIL
