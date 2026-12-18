@@ -1,0 +1,16 @@
+Flat profile:
+
+Each sample counts as 0.01 seconds.
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls   s/call   s/call  name    
+ 89.38     18.35    18.35    20928     0.00     0.00  Step
+  2.73     18.91     0.56                             __ieee754_exp_fma
+  1.80     19.28     0.37                             expf64
+  1.75     19.64     0.36                             __sin_fma
+  1.70     19.99     0.35 44236800     0.00     0.00  emission
+  0.93     20.18     0.19     1930     0.00     0.00  Wtime
+  0.68     20.32     0.14        1     0.14    19.10  main
+  0.34     20.39     0.07                             _init
+  0.29     20.45     0.06                             with_errno.constprop.0
+  0.19     20.49     0.04 44467200     0.00     0.00  population
+  0.15     20.52     0.03 44467200     0.00     0.00  district
