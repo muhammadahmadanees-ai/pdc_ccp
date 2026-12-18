@@ -1,0 +1,5 @@
+bin/
+*.o
+gmon.out
+mine_*.txt
+!logs/mine_*.txt
