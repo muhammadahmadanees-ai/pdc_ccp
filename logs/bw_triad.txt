@@ -1,0 +1,2 @@
+n = 20000000 (160.0 MB per array), best of 10: 0.036033 s, triad bandwidth = 13.32 GB/s (check 34181.0)
+CSV,triad,20000000,0.036033,13.321

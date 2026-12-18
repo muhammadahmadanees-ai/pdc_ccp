@@ -1,0 +1,5 @@
+n = 480, members = 4, hours = 48, dx = 250.000 m, dt = 33.027523 s, steps/hour = 109, steps = 5232
+prob_sum = 468429
+T_total = 20.3541 s  stencil 18.1608 s (89.2%)  host 1.6622 s (8.2%)  stats+output 0.5285 s (2.6%)
+cell updates = 4.8218e+09, rate = 2.6551e+08 updates/s, timer resolution = 1 ns
+CSV,serial,480,4,48,5232,20.354119,18.160758,1.662191,0.528468,2.6551e+08

@@ -1,0 +1,25 @@
+n = 480, members = 4, hours = 48, dx = 250.000 m, dt = 33.027523 s, steps/hour = 109, steps = 5232
+prob_sum = 468429
+T_total = 20.8152 s  stencil 18.6110 s (89.4%)  host 1.6713 s (8.0%)  stats+output 0.5305 s (2.5%)
+cell updates = 4.8218e+09, rate = 2.5908e+08 updates/s, timer resolution = 1 ns
+CSV,serial,480,4,48,5232,20.815206,18.611047,1.671252,0.530510,2.5908e+08
+n = 480, members = 4, hours = 48, dx = 250.000 m, dt = 33.027523 s, steps/hour = 109, steps = 5232
+prob_sum = 468429
+T_total = 20.8214 s  stencil 18.6414 s (89.5%)  host 1.6496 s (7.9%)  stats+output 0.5280 s (2.5%)
+cell updates = 4.8218e+09, rate = 2.5866e+08 updates/s, timer resolution = 1 ns
+CSV,serial,480,4,48,5232,20.821449,18.641394,1.649566,0.528015,2.5866e+08
+n = 480, members = 4, hours = 48, dx = 250.000 m, dt = 33.027523 s, steps/hour = 109, steps = 5232
+prob_sum = 468429
+T_total = 20.5319 s  stencil 18.2709 s (89.0%)  host 1.7032 s (8.3%)  stats+output 0.5554 s (2.7%)
+cell updates = 4.8218e+09, rate = 2.6391e+08 updates/s, timer resolution = 1 ns
+CSV,serial,480,4,48,5232,20.531891,18.270869,1.703168,0.555369,2.6391e+08
+n = 480, members = 4, hours = 48, dx = 250.000 m, dt = 33.027523 s, steps/hour = 109, steps = 5232
+prob_sum = 468429
+T_total = 20.7321 s  stencil 18.4975 s (89.2%)  host 1.6805 s (8.1%)  stats+output 0.5515 s (2.7%)
+cell updates = 4.8218e+09, rate = 2.6067e+08 updates/s, timer resolution = 1 ns
+CSV,serial,480,4,48,5232,20.732108,18.497503,1.680546,0.551508,2.6067e+08
+n = 480, members = 4, hours = 48, dx = 250.000 m, dt = 33.027523 s, steps/hour = 109, steps = 5232
+prob_sum = 468429
+T_total = 19.8191 s  stencil 17.7055 s (89.3%)  host 1.5962 s (8.1%)  stats+output 0.5152 s (2.6%)
+cell updates = 4.8218e+09, rate = 2.7233e+08 updates/s, timer resolution = 1 ns
+CSV,serial,480,4,48,5232,19.819103,17.705458,1.596179,0.515194,2.7233e+08
