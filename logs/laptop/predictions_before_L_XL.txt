@@ -1,0 +1,11 @@
+Written BEFORE the L and XL runs (laptop, gcc 11.4 -O2, one core).
+Model: one core is compute bound at the in-cache rate measured on S and M,
+r = 2.2e8 cell updates/s (min-time runs). One-core memory traffic needed at that
+rate = 2.2e8 x 32 B = 7 GB/s, below the measured triad roof (18.9 GB/s, 25 GB/s
+with write-allocate), so L and XL should NOT slow down per update on one core.
+Prediction L, 1 member, 6 hours: stencil = 6*320*1200^2 / 2.2e8 = 12.6 s, host ~0.5 s
+Prediction XL, 1 member, 1 hour: stencil = 800*2400^2 / 2.2e8 = 20.9 s, host ~0.3 s
+Falsified if the measured rate on L or XL is more than 15% below 2.2e8.
+Thu Dec 17 17:51:47 UTC 2026
+Outcome: L best 2.13e8 (held); XL best 1.58e8, 28% below (prediction FALSIFIED).
+The 16th M run (35.9 s, 1.49e8) shows the laptop itself slowed during the session.

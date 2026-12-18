@@ -1,0 +1,17 @@
+date: Thu Dec 17 17:48:09 UTC 2026
+Model name:                              Intel(R) Core(TM) Ultra 7 155H
+Thread(s) per core:                      2
+Core(s) per socket:                      2
+Socket(s):                               1
+L1d cache:                               96 KiB (2 instances)
+L2 cache:                                4 MiB (2 instances)
+L3 cache:                                24 MiB (1 instance)
+logical CPUs: 4 (Linux VM on the team laptop)
+Mem: 3.8Gi
+gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+flags: -O2 -Wall -std=c11 -lm
+Linux 6.8.0-149-generic
+verification fingerprints (tools/digest.py):
+S: rows 1536 prob_sum 212270 sha256-8digits 9b9e9a08cb1cf712   (reference: same)
+M: rows 192 prob_sum 468429 sha256-8digits 4f8ee371ba744a4c    (reference: same)
+bandwidth: n = 20000000 (160.0 MB per array), best of 10: 0.025453 s, triad bandwidth = 18.86 GB/s
